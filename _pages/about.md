@@ -17,7 +17,6 @@ profile:
 
 news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
-awards: true
 social: false # includes social icons at the bottom of the page
 passions: false # set to true to show the Passions section
 
@@ -34,4 +33,4 @@ My research focuses on reasoning techniques. My research interests lie in **RL f
 
 Feel free to reach out to me to explore potential research opportunities together.
 
-Latest update: Aug, 2026
+Latest update: Dec, 2026
