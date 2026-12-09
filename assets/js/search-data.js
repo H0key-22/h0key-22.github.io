@@ -10,14 +10,39 @@ ninja.data = [{
       window.location.href = "/";
     },
   },{id: "nav-blog",
-          title: "blog",
+          title: "Blog",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "news-join-hong-kong-university-of-science-and-technology-as-a-cse-phd-student",
+        },{id: "post-a-shortcut-for-diffusion-language-models",
+        
+          title: "A Shortcut for Diffusion Language Models",
+        
+        description: "",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/a-shortcut-for-diffusion-language-models/";
+          
+        },
+      },{id: "post-扩散语言模型的捷径",
+        
+          title: "扩散语言模型的捷径",
+        
+        description: "",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/a-shortcut-for-diffusion-language-models-zh/";
+          
+        },
+      },{id: "news-join-hong-kong-university-of-science-and-technology-as-a-cse-phd-student",
           title: 'Join Hong Kong University of Science and Technology as a CSE PhD Student....',
+          description: "",
+          section: "News",},{id: "news-released-cd1-on-arxiv-with-a-blog-post-on-causal-diffusion-language-models",
+          title: 'Released cd1 on arXiv, with a blog post on causal diffusion language models....',
           description: "",
           section: "News",},{
         id: 'social-email',
