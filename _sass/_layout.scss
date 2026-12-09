@@ -35,7 +35,10 @@ body.sticky-bottom-footer {
 @media (min-width: 576px) {
   .post-header {
     position: relative;
+  }
 
+  // Reserve the right side only on pages that show the motto.
+  .post-header:has(.profile-motto) {
     .post-title,
     .desc {
       padding-right: 32%;

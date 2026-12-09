@@ -15,13 +15,24 @@ layout: default
 
 <div class="post">
   <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
+    <h1 class="post-title serif-title">{{ page.title }}</h1>
     <p class="post-meta">
       Created on {{ page.date | date: '%B %d, %Y' }}
       {% if page.author %}by {{ page.author }}{% endif %}
       {% if page.last_updated %}, last updated on {{ page.last_updated | date: '%B %d, %Y' }}{% endif %}
       {% if page.meta %}• {{ page.meta }}{% endif %}
     </p>
+    {% if page.ref %}
+      {% assign translations = site.posts | where: 'ref', page.ref | where_exp: 'post', 'post.lang != page.lang' %}
+      {% for translation in translations %}
+        <p class="post-meta lang-switch">
+          <a href="{{ translation.url | relative_url }}">
+            <i class="fa-solid fa-language fa-sm"></i>
+            {% if translation.lang == 'zh' %}中文版{% else %}English version{% endif %}
+          </a>
+        </p>
+      {% endfor %}
+    {% endif %}
     <p class="post-tags">
       {% if url_beginning == '/blog/' %}
         <a href="{{ year | prepend: '/blog/' | relative_url }}"> <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
